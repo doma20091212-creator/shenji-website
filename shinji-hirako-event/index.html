@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shinji Hirako</title>
+<meta name="claude:search" content="A fan page introducing a Bleach captain and leader of the Visored, with sections on his story and powers. A button triggers a blurred cut-in with a release line and music, then flips the whole page upside down and inverts the cursor, like a sense-reversing sword ability. Near-black page under a blood-red sky glow with icy blue accents and a ruined skyline silhouette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="site">
+ <div class="wrap">
+  <header class="hero">
+   <div>
+    <p class="name" data-text="Shinji Hirako">Shinji Hirako</p>
+    <p class="mirror" aria-hidden="true">Shinji Hirako</p>
+    <p class="lede">Captain of the 5th Division, leader of the Visored, jazz lover, and the man who turned his own betrayal into a hundred years of patience.</p>
+    <button class="btn" id="go">Wanna see something special?</button><br>
+    <button class="btn" id="reset">Put the world back</button>
+   </div>
+   <div class="photo" id="maskSlot"></div>
+  </header>
+ </div>
+ <section><div class="wrap">
+  <h2>Who he is</h2>
+  <p>Shinji was a captain of the Gotei 13 when his own lieutenant, Aizen, secretly used him and others in a Hollowfication experiment. Exiled from Soul Society, he gathered the survivors into the Visored, Soul Reapers carrying Hollow power, and later helped Ichigo master his inner Hollow. After Aizen’s defeat, Shinji returned to lead the 5th Division again.</p>
+ </div></section>
+ <section><div class="wrap">
+  <h2>His powers</h2>
+  <div class="cols">
+   <div><h3>Sakanade</h3><p>His zanpakutō reverses an opponent’s senses. Up becomes down, left becomes right, and attacks seem to come from the wrong side.</p></div>
+   <div><h3>Hollow mask</h3><p>Like every Visored, he can summon a Hollow mask for a huge power boost and fire Cero.</p></div>
+   <div><h3>Bankai</h3><p>Turns friend and foe against each other across a whole battlefield. Deadly against armies, useless in a duel, so he almost never uses it.</p></div>
+  </div>
+ </div></section>
+ <footer>A fan page. Press Esc to escape the inverted world.</footer>
+</div>
+
+<div id="cut" aria-hidden="true">
+ <div class="fig" id="bankaiSlot">Bankai photo goes here</div>
+ <div id="line"></div>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="ripple" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence id="turb" type="fractalNoise" baseFrequency="0.012 0.05" numOctaves="2" seed="3" result="n"/><feDisplacementMap id="disp" in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<svg id="fake" viewBox="0 0 24 24"><path d="M4 2l16 11-7 1.5L9.5 22z" fill="#fff" stroke="#000" stroke-width="1.5"/></svg>
+<audio id="theme" preload="auto"></audio>
+<audio id="voice" preload="auto"></audio>
+<audio id="welcome" preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
